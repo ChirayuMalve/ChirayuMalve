@@ -4,21 +4,21 @@
 </p>
 
 <h1 align="center">Chirayu Malve</h1>
-<h3 align="center">Python Developer | AI Enthusiast</h3>
+<h3 align="center">Python Developer</h3>
 
 <p align="center">
-  <em>Building efficient solutions through Python, data and continuous learning</em>
+  <em>Building solutions through code, logic and continuous improvement</em>
 </p>
 
 ---
 
 ### 🧠 About Me  
 
-I'm a Python developer exploring the world of Artificial Intelligence and Data Science.
+I'm a Python developer focused on building practical solutions and improving my problem-solving skills.
 
-I enjoy solving problems, building projects, and improving my programming skills through clean code and logical thinking.
+I enjoy working with data, exploring programming concepts, and creating projects that help me understand technology better.
 
-Currently learning AI concepts and strengthening my foundation in Python, data handling, and automation.
+I believe in writing clean code, learning consistently, and improving one step at a time.
 
 ---
 
@@ -40,16 +40,6 @@ Currently learning AI concepts and strengthening my foundation in Python, data h
 <p>
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
   <img src="https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge&logo=python&logoColor=white" />
-</p>
-
-
-<!-- Learning -->
-<h4>Currently Learning</h4>
-
-<p>
-  <img src="https://img.shields.io/badge/Artificial%20Intelligence-Learning-blue?style=for-the-badge&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/Machine%20Learning-Learning-orange?style=for-the-badge&logo=scikitlearn&logoColor=white" />
-  <img src="https://img.shields.io/badge/Data%20Science-Learning-green?style=for-the-badge&logo=python&logoColor=white" />
 </p>
 
 
