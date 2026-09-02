@@ -36,11 +36,6 @@ I believe in writing clean code, learning consistently, and improving one step a
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="50" />
 </p>
 
-<p>
-  <b>Python</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <b>C++</b>
-</p>
-
 <!-- Python Libraries -->
 
 <h4>Python Libraries</h4>
