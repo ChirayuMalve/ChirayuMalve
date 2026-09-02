@@ -15,12 +15,11 @@
 
 ### 🧠 About Me
 
-I'm a Python developer focused on building practical solutions and improving my problem-solving skills.
+I'm a Python developer passionate about building practical solutions and strengthening my problem-solving abilities through consistent learning and hands-on development.
 
-I enjoy working with data, exploring programming concepts, and creating projects that help me understand technology better.
+I enjoy working with data, exploring programming concepts, and practicing Data Structures and Algorithms using C++ to improve my logical thinking and computational skills.
 
-I believe in writing clean code, learning consistently, and improving one step at a time.
-
+I'm continuously expanding my technical knowledge while focusing on writing clean, efficient, and maintainable code through practical projects and consistent practice.
 ---
 
 ### 🛠️ Tech Stack
