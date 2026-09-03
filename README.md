@@ -20,6 +20,7 @@ I'm a Python developer passionate about building practical solutions and strengt
 I enjoy working with data, exploring programming concepts, and practicing Data Structures and Algorithms using C++ to improve my logical thinking and computational skills.
 
 I'm continuously expanding my technical knowledge while focusing on writing clean, efficient, and maintainable code through practical projects and consistent practice.
+
 ---
 
 ### 🛠️ Tech Stack
@@ -51,7 +52,6 @@ I'm continuously expanding my technical knowledge while focusing on writing clea
 
 <p>
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-025E8C?style=for-the-badge&logo=mysql&logoColor=white" />
 </p>
 
 <!-- Tools & Technologies -->
